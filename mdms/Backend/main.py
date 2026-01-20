@@ -34,7 +34,7 @@ async def startup_event():
 # -------------------------------------
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],      # For DEV only — tighten in PROD
+    allow_origins=["https://mdms-1.vercel.app", "https://mdms1.onrender.com"],      # For DEV only — tighten in PROD
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
